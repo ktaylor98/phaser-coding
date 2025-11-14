@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Button Navigation</title>
+  <title>Navigation Page</title>
   <style>
     .btn {
       display: inline-block;
@@ -16,13 +16,41 @@
     .btn:hover {
       background-color: #0056b3;
     }
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
   </style>
 </head>
 <body>
-  <a href="Kai" class="btn">Go to Page 1</a>
-  <a href="marshall" class="btn">Go to Page 2</a>
-  <a href="jared" class="btn">Go to Page 3</a>
-  <a href="matthew" class="btn">Go to Page 4</a>
-  <a href="Mr_T" class="btn">Go to Page 5</a>
+  <h1>Welcome! Choose a Page</h1>
+  <a href="page1.html" class="btn">Go to Page 1</a>
+  <a href="page2.html" class="btn">Go to Page 2</a>
+  <a href="page3.html" class="btn">Go to Page 3</a>
+  <a href="page4.html" class="btn">Go to Page 4</a>
+  <a href="page5.html" class="btn">Go to Page 5</a>
+</body>
+</html>
+
+
+</head>
+<body>
+  <h1>click on a button to take you to an apted description of myself and my classmates using pokemon</h1>
+  
+<body>
+</html>
+
+  <br><br>
+  <a href="index.html" class="btn">Back to Home</a>
+<h1>This is Page 2</h1>
+<img src="mega-greninja.PNG" alt="">
+<h1>This is Page 3</h1>
+<img src="shiny-mega-rayquaza.PNG" alt="Image for Page 2">
+<h1>This is Page 4</h1>
+<img src="mega-mewtwo-Y.JPG" alt="Image for Page 3">
+<h1>This is Page 5</h1>
+<img src="mega-Starmie.JPG" alt="Image for Page 4">
+<h1>This is Page 6</h1>
+<img src="mega-emboar.JPG" alt="Image for Page 5">
 </body>
 </html>
